@@ -45,4 +45,7 @@ Project Name
 Phishing Detection System
 
 ## Project Screenshots
-![Phishing Detection System](screenshots/website-homepage.png)
+
+![Phishing Detection System](project%20photo%20%282%29.jpeg)
+
+![Phishing Detection System](project%20photo.jpeg)
