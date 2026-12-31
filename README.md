@@ -43,3 +43,6 @@ Database passwords and sensitive credentials should not be uploaded to GitHub.
 Project Name
 
 Phishing Detection System
+
+## Project Screenshots
+![Phishing Detection System](screenshots/website-homepage.png)
